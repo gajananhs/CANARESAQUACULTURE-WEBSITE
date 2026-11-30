@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://canaresaquaculture.com/sitemap.xml
